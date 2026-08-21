@@ -8,16 +8,18 @@ type ButtonProps = React.ButtonHTMLAttributes<HTMLButtonElement> & {
 
 export function Button({ children, variant = "primary", className = "", ...props }: ButtonProps) {
     const variantStyles = {
-        primary: "bg-black text-white hover:bg-gray-800",
-        secondary: "bg-white text-gray-900 border border-gray-300 hover:bg-gray-50",
-        tertiary: "bg-transparent text-blue-600 hover:underline px-0 py-0 rounded-none",
+        primary: "bg-[#151827] text-white hover:bg-[#426bdb]",
+        secondary: "border border-[#dfe1e8] bg-white text-[#151827]",
+        tertiary: "bg-transparent px-0 text-[#426bdb]",
     };
 
     return (
-        <button className={cn("cursor-pointer inline-flex items-center justify-center font-medium transition-colors focus:outline-none px-4 py-1.5 rounded-lg text-sm",
-            variantStyles[variant],
-            className
-        )}
+        <button
+            className={cn(
+                "inline-flex cursor-pointer items-center gap-3.5 rounded-full border-0 px-5 py-[13px] text-[.78rem] font-semibold transition-transform duration-200 hover:-translate-y-0.5",
+                variantStyles[variant],
+                className,
+            )}
             {...props}
         >
             {children}
