@@ -1,40 +1,46 @@
 import { FaGithub } from "react-icons/fa";
+import devImage from "@/assets/dev1.jfif";
+import figmaImage from "@/assets/figma.jfif";
+import figmaTwoImage from "@/assets/figma2.jfif";
+import faceAppImage from "@/assets/FP1.jfif";
+import faceAppTwoImage from "@/assets/FP2.jfif";
+import portfolioImage from "@/assets/HMCS.jfif";
 
 const projects = [
   {
     title: "Portfolio Website (HTML, CSS)",
     type: "Web Development",
-    image: "/src/assets/HMCS.jfif",
+    image: portfolioImage,
     github: "https://github.com/Dodotskiee/WebDevLast.git",
   },
   {
     title: "FIGMA",
     type: "Figma",
-    image: "/src/assets/FIGMA.jfif",
+    image: figmaImage,
     github: "https://github.com/Dodotskie/Figma.git",
   },
   {
     title: "FIGMA",
     type: "Figma",
-    image: "/src/assets/figma2.jfif",
+    image: figmaTwoImage,
     github: "https://github.com/Dodotskie/Figma.git",
   },
   {
     title: "Website",
     type: "(HTML, CSS)",
-    image: "/src/assets/dev1.jfif",
+    image: devImage,
     github: "https://github.com/Dodotskiee/PTECOM.git",
   },
   {
     title: "Face App (nodejs)",
     type: "IM1",
-    image: "/src/assets/FP1.jfif",
+    image: faceAppImage,
     github: "https://github.com/Dodotskie/IM-FINAL.git",
   },
   {
     title: "Face App (nodejs)",
     type: "IM1",
-    image: "/src/assets/FP2.jfif",
+    image: faceAppTwoImage,
     github: "https://github.com/Dodotskie/IM-FINAL.git",
   },
 ];

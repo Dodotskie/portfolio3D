@@ -1,3 +1,5 @@
+import skillsImage from "@/assets/hacker-pc.gif";
+
 const skills = [
   { name: "HTML", value: 10, icon: "<>" },
   { name: "CSS", value: 10, icon: "CSS" },
@@ -44,7 +46,7 @@ export function SkillsSection() {
         <div className="h-[340px] overflow-hidden rounded-lg bg-[#dbe5ff] max-[700px]:h-[260px]">
           <img
             className="h-full w-full object-cover opacity-80"
-            src="/src/assets/hacker-pc.gif"
+            src={skillsImage}
             alt="Laptop and code on a desk"
           />
         </div>
